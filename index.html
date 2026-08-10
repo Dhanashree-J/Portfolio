@@ -28,7 +28,7 @@
   <section class="home" id="home">
     <h1>Hi, I'm Dhanashree J</h1>
     <p>Computer Science Graduate | Aspiring Software Engineer | Web Developer</p>
-    <a href="https://drive.google.com/file/d/1aYMIQhDPH5Rb8as1JcaikSlvcGQJJC-s/view?usp=sharing" target="_blank" class="btn">Resume</a>
+    <a href="resume\Dhanashree J_Resume.pdf" target="_blank" class="btn">Resume</a>
   </section>
 
   <section id="about" class="about">
@@ -87,7 +87,7 @@
         <div class="skill">
              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPJ5POJk0x-JpS68wRxqGPYtqQVmEBDhnv9FENtOzU8Sy_ntLI2LwLK7ft&s=10" alt="postgressql">
             <p>
-                Postgres SQL
+                PostgreSQL
             </p>
         </div>
     </div>
@@ -104,7 +104,7 @@
           <i class="fa-brands fa-github"></i>
           Github
         </a>
-        <a href="https://drive.google.com/file/d/10v6ea4lOZkU0LliAbf1DjAofOJDMpUTg/view?usp=sharing" target="_blank" class="internship-btn">
+        <a href="internship\Dhanashree J_Internship.pdf" target="_blank" class="internship-btn">
           <i class="fa-solid fa-certificate"></i>
           Certificate
         </a>
@@ -121,7 +121,7 @@
         <p>A simple web application built using HTML, CSS, and JavaScript that helps manage personal finances by tracking income and expenses. It dynamically updates the balance in real time and allows users to add, view, and delete transactions easily.</p>
         <div class="project-links">
           <a href="https://github.com/Dhanashree-J/Internship.git" target="_blank" class="project-btn">
-            <i class="fa-brands fa-github"></i> View Code
+            <i class="fa-brands fa-github"></i> Github
           </a>
           <a href="https://dhanashree-j.github.io/Internship/Expense%20Tracker/index.html" target="_blank" class="project-btn">
             <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
@@ -134,7 +134,7 @@
         <p>Built a simple full-stack to-do list application using Node.js, Express.js, EJS, and PostgreSQL, implementing CRUD operations for efficient task management and persistent data storage.</p>
         <div class="project-links">
           <a href="https://github.com/Dhanashree-J/To-Do-List.git" target="_blank" class="project-btn">
-            <i class="fa-brands fa-github"></i> View Code
+            <i class="fa-brands fa-github"></i> Github
           </a>
         </div>
       </div>
@@ -144,7 +144,7 @@
         <p>A web application to streamline pharmacy operations. It supports inventory management, sales report generation and billing. It also contains role-based dashboards for Owner and Pharmacist,enabling real-time insights into stock,sales,billing.</p>
         <div class="project-links">
           <a href="https://github.com/Dhanashree-J/Pharmacy-System.git" target="_blank" class="project-btn">
-            <i class="fa-brands fa-github"></i> View Code
+            <i class="fa-brands fa-github"></i> Github
           </a>
         </div>
       </div>
@@ -154,7 +154,7 @@
         <p>Explored medical image segmentation using MobileSAM integrated with Hadoop MapReduce for distributed processing. Implemented the segmentation workflow in single-system and cluster-based environments and analyzed the execution performance across the two setups.</p>
         <div class="project-links">
           <a href="https://github.com/Dhanashree-J/Medical_ImageSegmentation.git" target="_blank" class="project-btn">
-            <i class="fa-brands fa-github"></i> View Code
+            <i class="fa-brands fa-github"></i> Github
           </a>
         </div>
       </div>
@@ -168,14 +168,18 @@
     <div class="social-links">
       <ul style="list-style-type:none;">
       <li><a href="https://linkedin.com/in/dhanashree-j-a8638a310" target="_blank"><i class="fab fa-linkedin"></i>      LinkedIn</a></li>
-      <li><a href="https://github.com/Dhanashree-J" target="_blank"><i class="fab fa-github"></i>      GitHub</a></li>
+      <li><a href="https://github.com/Dhanashree-J" target="_blank"><i class="fab fa-github"></i>     Github</a></li>
       <li><a href="mailto:dhanashree.26csa@licet.ac.in"><i class="fas fa-envelope"></i>      Email- dhanashree.26csa@licet.ac.in</a></li>
      </ul>
     </div>
    </div>
 </section>
 <footer>
-    <p>© 2025 Dhanashree J. All Rights Reserved.</p>
+    <p id="footer"></p>
   </footer>
+  <script>
+    const date=new Date();
+    document.getElementById("footer").innerHTML=date.getFullYear()+"@Dhanashree J. All Rights Reserved.";
+  </script>
 </body>
 </html>
