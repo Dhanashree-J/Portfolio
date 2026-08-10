@@ -3,8 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <title>My Portfolio</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -23,15 +27,16 @@
 
   <section class="home" id="home">
     <h1>Hi, I'm Dhanashree J</h1>
-    <p>Final year Computer Science Student | Aspiring Software Engineer</p>
-    <a href="https://drive.google.com/file/d/1-K8wJy9R7Qws9NhY4GbdxeCfXkNqWub1/view?usp=sharing" target="_blank" class="btn">Resume</a>
+    <p>Computer Science Graduate | Aspiring Software Engineer | Web Developer</p>
+    <a href="https://drive.google.com/file/d/1aYMIQhDPH5Rb8as1JcaikSlvcGQJJC-s/view?usp=sharing" target="_blank" class="btn">Resume</a>
+>>>>>>> 76db71b (Updated)
   </section>
 
   <section id="about" class="about">
     <h2>About Me</h2>
- <p>
-        I am a final-year Computer Science Engineering student passionate about problem solving and software development. During my internship, I worked on frontend development projects that strengthened my skills in building user-friendly applications. I am eager to expand my expertise in different areas of software engineering and contribute to impactful projects
-        </p>
+    <p>
+      I am a Computer Science graduate with a strong interest in software and web development. I enjoy building practical applications, solving problems, and learning new technologies. I am currently seeking an entry-level software engineering role where I can apply my skills, contribute to real-world projects, and continue growing as a developer.
+    </p>
   
   </section>
   
@@ -69,9 +74,21 @@
             </p>
         </div>
         <div class="skill">
-             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4fIJGh8KPaVmyxQZDERImhW9lQc0elNlXeQ&s" alt="sql">
+             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5Os0zJwzhfavrr_gjKhCyREZswfpVEvlCUzvE0tZFjBg1FjMs6iUhxhk&s=10" alt="nodejs">
             <p>
-                SQL
+                Node.js
+            </p>
+        </div>
+        <div class="skill">
+             <img src="https://github.com/expressjs.png" alt="expressjs">
+            <p>
+               Express.js
+            </p>
+        </div>
+        <div class="skill">
+             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPJ5POJk0x-JpS68wRxqGPYtqQVmEBDhnv9FENtOzU8Sy_ntLI2LwLK7ft&s=10" alt="postgressql">
+            <p>
+                Postgres SQL
             </p>
         </div>
     </div>
@@ -81,10 +98,18 @@
   	<h2>Internship</h2>
     <div id="internship">
       <h3>Zoho Corporation Private Limited,Chennai</h3>
-      <img src="https://i.pinimg.com/736x/36/76/4c/36764cad429d97090de6e08a7ef82c7b.jpg" alt="logo" style="float:left;height:200px;width:250px;">
+      <img src="https://i.pinimg.com/736x/36/76/4c/36764cad429d97090de6e08a7ef82c7b.jpg" alt="logo">
       <p>Learned and practiced the basic web technologies with assigned tasks and gained hands-on experience in building responsive web pages.</p>
-      <a href="https://dhanashree-j.github.io/Internship/" target="_blank" >Github</a>
-      <a href="https://drive.google.com/file/d/10v6ea4lOZkU0LliAbf1DjAofOJDMpUTg/view?usp=sharing" target="_blank">Certificate</a>
+      <div class="internship-links">
+        <a href="https://dhanashree-j.github.io/Internship/" target="_blank" class="internship-btn">
+          <i class="fa-brands fa-github"></i>
+          Github
+        </a>
+        <a href="https://drive.google.com/file/d/10v6ea4lOZkU0LliAbf1DjAofOJDMpUTg/view?usp=sharing" target="_blank" class="internship-btn">
+          <i class="fa-solid fa-certificate"></i>
+          Certificate
+        </a>
+      </div>
     </div>
   </section>
 
@@ -95,13 +120,44 @@
         <h3>Simple Expense Tracker</h3>
         <img src="https://media.licdn.com/dms/image/v2/D5612AQGplp7JKG6Iiw/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1673950361361?e=2147483647&v=beta&t=L4d5P81GijVgU4u1yJtFLVsIqATkfWTrymEPSd_C6_o" alt="expense">
         <p>A simple web application built using HTML, CSS, and JavaScript that helps manage personal finances by tracking income and expenses. It dynamically updates the balance in real time and allows users to add, view, and delete transactions easily.</p>
-        <a href="https://github.com/Dhanashree-J/Internship.git" target="_blank">View Code</a>
+        <div class="project-links">
+          <a href="https://github.com/Dhanashree-J/Internship.git" target="_blank" class="project-btn">
+            <i class="fa-brands fa-github"></i> View Code
+          </a>
+          <a href="https://dhanashree-j.github.io/Internship/Expense%20Tracker/index.html" target="_blank" class="project-btn">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+          </a>
+        </div>
+      </div>
+      <div class="project-card">
+        <h3>To-Do List Web Application</h3>
+        <img src="https://static.vecteezy.com/system/resources/previews/026/131/479/non_2x/cartoon-to-do-list-icon-in-comic-style-checklist-task-list-sign-illustration-pictogram-reminder-business-splash-effect-concept-vector.jpg" alt="todo">
+        <p>Built a simple full-stack to-do list application using Node.js, Express.js, EJS, and PostgreSQL, implementing CRUD operations for efficient task management and persistent data storage.</p>
+        <div class="project-links">
+          <a href="https://github.com/Dhanashree-J/To-Do-List.git" target="_blank" class="project-btn">
+            <i class="fa-brands fa-github"></i> View Code
+          </a>
+        </div>
       </div>
       <div class="project-card">
         <h3>Pharmacy Management System</h3>
-        <img src="https://www.peppill.com/wp-content/uploads/2019/06/Pharmacy-Management-new.jpg" alt="system">
+        <img src="https://static.vecteezy.com/system/resources/previews/054/992/066/non_2x/pharmacy-logo-design-free-vector.jpg" alt="system">
         <p>A web application to streamline pharmacy operations. It supports inventory management, sales report generation and billing. It also contains role-based dashboards for Owner and Pharmacist,enabling real-time insights into stock,sales,billing.</p>
-        <a href="https://github.com/Dhanashree-J/Pharmacy-System.git" target="_blank">View Code</a>
+        <div class="project-links">
+          <a href="https://github.com/Dhanashree-J/Pharmacy-System.git" target="_blank" class="project-btn">
+            <i class="fa-brands fa-github"></i> View Code
+          </a>
+        </div>
+      </div>
+      <div class="project-card">
+        <h3>Distributed Medical Image Segmentation System</h3>
+        <img src="https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs42452-020-1956-4/MediaObjects/42452_2020_1956_Fig1_HTML.jpg" alt="segmented">
+        <p>Explored medical image segmentation using MobileSAM integrated with Hadoop MapReduce for distributed processing. Implemented the segmentation workflow in single-system and cluster-based environments and analyzed the execution performance across the two setups.</p>
+        <div class="project-links">
+          <a href="https://github.com/Dhanashree-J/Medical_ImageSegmentation.git" target="_blank" class="project-btn">
+            <i class="fa-brands fa-github"></i> View Code
+          </a>
+        </div>
       </div>
     </div>
   </section>
